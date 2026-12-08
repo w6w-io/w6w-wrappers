@@ -139,11 +139,12 @@ test("connections.list returns an empty array, and carries no query string", asy
 });
 
 test("workflows.list unwraps the envelope, and is empty-safe", async () => {
-  const c = client(() => json({ workflows: [WORKFLOW] }));
+  const presented: WorkflowSummary = { ...WORKFLOW, icon: "sync" };
+  const c = client(() => json({ workflows: [presented] }));
 
   const workflows = await c.client.workflows.list();
 
-  assertEquals(workflows, [WORKFLOW]);
+  assertEquals(workflows, [presented]);
   assertEquals(c.calls[0].method, "GET");
   assertEquals(c.calls[0].url, "https://api.example.com/workflows");
 

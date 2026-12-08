@@ -317,6 +317,12 @@ class ConnectionsListTest(unittest.TestCase):
 
 
 class WorkflowsListTest(unittest.TestCase):
+    def test_presentation_icon_is_optional_and_preserved(self) -> None:
+        instance, _calls = client(responding({"workflows": [dict(WORKFLOW_BODY, icon="sync"), WORKFLOW_BODY]}))
+        rows = instance.workflows.list()
+        self.assertEqual(rows[0].icon, "sync")
+        self.assertIsNone(rows[1].icon)
+
     """`GET /workflows[?project=]` — the envelope, and the scope."""
 
     def test_list_unwraps_the_envelope_and_returns_the_workflows(self) -> None:

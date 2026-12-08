@@ -808,6 +808,8 @@ class WorkflowSummary:
     runCount: int
     #: ISO-8601 timestamp. A string, deliberately.
     updatedAt: str
+    #: Optional presentation icon (named glyph or image URL).
+    icon: Optional[str] = None
 
     @classmethod
     def from_wire(cls, body: Any) -> "WorkflowSummary":
@@ -830,6 +832,7 @@ class WorkflowSummary:
             tags=_text_list(body, "tags"),
             runCount=_count(body, "runCount"),
             updatedAt=_text(body, "updatedAt"),
+            icon=_nullable_text(body, "icon"),
         )
 
 
