@@ -1,7 +1,7 @@
 {
   "name": "@w6w/sdk",
-  "version": "0.12.2",
-  "description": "Typed client for the w6w HTTP API. Thin transport, auth and error mapping — nothing else.",
+  "version": "0.12.3",
+  "description": "Typed client for the w6w HTTP API. Thin transport, auth and error mapping \u2014 nothing else.",
   "license": "MIT",
   "repository": {
     "type": "git",

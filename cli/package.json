@@ -1,6 +1,6 @@
 {
   "name": "@w6w/cli",
-  "version": "0.12.2",
+  "version": "0.12.3",
   "description": "The w6w command-line client. Thin transport over the w6w HTTP API, with help generated from the shared wrapper contract.",
   "license": "MIT",
   "repository": {
@@ -10,7 +10,13 @@
   },
   "homepage": "https://github.com/w6w-io/w6w-wrappers/tree/main/cli#readme",
   "bugs": "https://github.com/w6w-io/w6w-wrappers/issues",
-  "keywords": ["w6w", "workflow", "cli", "client", "api"],
+  "keywords": [
+    "w6w",
+    "workflow",
+    "cli",
+    "client",
+    "api"
+  ],
   "type": "module",
   "bin": {
     "w6w": "./dist/bin/w6w.js"
@@ -23,7 +29,9 @@
       "import": "./dist/mod.js"
     }
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "sideEffects": false,
   "engines": {
     "node": ">=18"
@@ -33,7 +41,7 @@
     "vendor:assemble": "node scripts/vendor-app-assemble.mjs"
   },
   "dependencies": {
-    "@w6w/sdk": "^0.12.2"
+    "@w6w/sdk": "^0.12.3"
   },
   "devDependencies": {
     "@types/node": "^22.20.5",
