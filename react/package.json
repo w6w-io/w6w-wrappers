@@ -1,7 +1,7 @@
 {
   "name": "@w6w/react",
-  "version": "0.12.2",
-  "description": "React bindings for @w6w/sdk — a <W6WProvider>, a small hook set, and a structural adapter for @w6w/ui's W6WApi contract.",
+  "version": "0.12.3",
+  "description": "React bindings for @w6w/sdk \u2014 a <W6WProvider>, a small hook set, and a structural adapter for @w6w/ui's W6WApi contract.",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -44,13 +44,13 @@
     "react": ">=18"
   },
   "dependencies": {
-    "@w6w/sdk": "^0.12.2"
+    "@w6w/sdk": "^0.12.3"
   },
   "devDependencies": {
     "@biomejs/biome": "^1.9.4",
     "@types/react": "^18.3.17",
     "@w6w/ui": "0.1.0",
-    "jsdom": "^30.0.1",
+    "jsdom": "^31.3.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "typescript": "^5.7.2"
