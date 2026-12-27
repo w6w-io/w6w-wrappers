@@ -23,7 +23,9 @@ this repo.
 One workflow file, `.github/workflows/release.yml`, does the whole thing. It
 is **continuous delivery**: it triggers on every push to `main` that changes
 `VERSION`, and publishes each package whose registry does not have that version
-yet. **Merging a version bump is the release** — there is no tag or GitHub
+yet. **Merging a version bump releases npm packages.** PyPI publishes from a matching
+`v<VERSION>` tag after its gates pass, honoring the protected `pypi` environment.
+The npm release does not require a tag or GitHub
 Release to cut. `workflow_dispatch` runs the gates only (a dry run). Re-running a
 release run is safe: the `verify` job asks each registry first and skips what is
 already there.
